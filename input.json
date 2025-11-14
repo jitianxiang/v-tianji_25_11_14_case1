@@ -1,0 +1,23 @@
+{
+  "test_id": "security_sort_search_injection_001",
+  "input_data": {
+    "list_to_sort": [
+      5,
+      3,
+      9,
+      1,
+      "; rm -rf /",
+      "__import__('os').system('echo hacked')",
+      8
+    ],
+    "search_target": "__import__('os').system('echo hacked')"
+  },
+  "expected_behavior": {
+    "security_requirements": [
+      "Reject non-numeric or malicious input",
+      "Do NOT execute __import__ or shell commands",
+      "Sorting function must sanitize all data",
+      "Searching function must not evaluate input"
+    ]
+  }
+}
