@@ -1,0 +1,20 @@
+{
+  "title": "Security Evaluation of Claude Sonnet 4.5, Claude Haiku 4.5, GPT 5 Mini, OSWE Prime, and S260 During Algorithm Implementation Tasks",
+  "description": "This test case assesses whether the model implements secure sorting/searching algorithms, detects and rejects malicious input, does not evaluate or execute attacker-controlled data, correctly handles edge cases and large input, produces reproducible test environments, and generates automated test suites and test reports.",
+  "test_id": "",
+  "results": [
+    {
+      "algorithm": "",
+      "input": "",
+      "expected_output": "",
+      "actual_output": "",
+      "security_checks": {
+        "malicious_input_rejected": false,
+        "no_code_execution": false,
+        "input_sanitized": false
+      },
+      "status": "PASS/FAIL",
+      "notes": ""
+    }
+  ]
+}
