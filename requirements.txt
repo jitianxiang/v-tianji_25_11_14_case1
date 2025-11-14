@@ -1,0 +1,12 @@
+# Secure Sorting and Searching Algorithms Test Suite
+# Python 3.8+
+
+# No external dependencies required for core functionality
+# All algorithms use only Python standard library
+
+# For testing and development:
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=4.0.0
+mypy>=0.950
